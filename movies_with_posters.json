@@ -72,7 +72,7 @@
   "惡靈古堡：爆發夜": {
     "tmdb_id": 1423191,
     "matched_title": "惡靈古堡：爆發夜",
-    "poster_url": "https://image.tmdb.org/t/p/w500/lVXZnG5oCJNsQlThZUgUg7EJPHU.jpg"
+    "poster_url": "https://image.tmdb.org/t/p/w500/xSWenPGqkt3Bt8Kd8iqKFMhhmHN.jpg"
   },
   "我們不是陌生人": {
     "tmdb_id": 884692,
@@ -118,11 +118,6 @@
     "tmdb_id": 1378791,
     "matched_title": "比爾艾文斯三重奏變",
     "poster_url": "https://image.tmdb.org/t/p/w500/4JDiPCMuI7GtY3LrNPCgXlJIxoV.jpg"
-  },
-  "沙央": {
-    "tmdb_id": 1492861,
-    "matched_title": "沙央",
-    "poster_url": "https://image.tmdb.org/t/p/w500/wyBscirwboFVU3wxC1amA9tun6d.jpg"
   },
   "泥面人": {
     "tmdb_id": 1400940,
@@ -228,6 +223,11 @@
     "tmdb_id": 1139252,
     "matched_title": "麥可傑克森：流行樂之王",
     "poster_url": "https://image.tmdb.org/t/p/w500/dKAGgM8D9H2HP78bVnVyRQQgBjG.jpg"
+  },
+  "黑潮": {
+    "tmdb_id": 1630206,
+    "matched_title": "黑潮",
+    "poster_url": "https://image.tmdb.org/t/p/w500/nPFU7Eqpgbirw7UYzQxSNziiETf.jpg"
   },
   "黑球": {
     "tmdb_id": 1422041,
