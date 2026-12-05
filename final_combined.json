@@ -387,12 +387,6 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/ue2Orwc7nNYFixoOLBHpse2H1uX.jpg"
     },
     {
-      "title": "世紀初戀 楊麗花",
-      "tmdb_id": 1567233,
-      "matched_title": "世紀初戀 楊麗花",
-      "poster_url": "https://image.tmdb.org/t/p/w500/eHBuJabBKF8mgHBRoVFSKmkBPVv.jpg"
-    },
-    {
       "title": "你與花火與約定",
       "tmdb_id": 1622621,
       "matched_title": "你與花火與約定",
@@ -513,6 +507,12 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/f2AHd0mWJrLLwc6elLcSNVbsy8f.jpg"
     },
     {
+      "title": "樂園追放",
+      "tmdb_id": 304023,
+      "matched_title": "樂園追放 -Expelled from Paradise-",
+      "poster_url": "https://image.tmdb.org/t/p/w500/iKgMqRSZ9kxsZ5D9WgtMdi5gAx6.jpg"
+    },
+    {
       "title": "樂園追放 心之共鳴",
       "tmdb_id": 1236857,
       "matched_title": "樂園追放：心之共鳴",
@@ -555,10 +555,10 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/4WZ2Ls3cvx0IM6FuTfv7PHWrPLy.jpg"
     },
     {
-      "title": "綻放的巴黎之星",
-      "tmdb_id": 1526874,
-      "matched_title": "綻放的巴黎之星",
-      "poster_url": "https://image.tmdb.org/t/p/w500/cQjD3fo43AwMIuy2LhE3J1OVC2G.jpg"
+      "title": "聖誕驚奇夜",
+      "tmdb_id": 1567605,
+      "matched_title": "聖誕驚奇夜",
+      "poster_url": "https://image.tmdb.org/t/p/w500/vzwT9kHTAM9tMFmBjwO1hej1k0M.jpg"
     },
     {
       "title": "致遙不可及彼方的你",
@@ -631,6 +631,12 @@
       "tmdb_id": 1310387,
       "matched_title": "魔法科高中的劣等生 四葉繼承篇",
       "poster_url": "https://image.tmdb.org/t/p/w500/gQOebdabicgw4NsAtjGIS92ahE9.jpg"
+    },
+    {
+      "title": "麥可傑克森：流行樂之王",
+      "tmdb_id": 1139252,
+      "matched_title": "麥可傑克森：流行樂之王",
+      "poster_url": "https://image.tmdb.org/t/p/w500/dKAGgM8D9H2HP78bVnVyRQQgBjG.jpg"
     },
     {
       "title": "黑球",
