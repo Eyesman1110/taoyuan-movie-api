@@ -405,16 +405,16 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/mgP63ga07Eqc7KjFLFKgszcYGI1.jpg"
     },
     {
+      "title": "世紀初戀 楊麗花",
+      "tmdb_id": 1567233,
+      "matched_title": "世紀初戀 楊麗花",
+      "poster_url": "https://image.tmdb.org/t/p/w500/eHBuJabBKF8mgHBRoVFSKmkBPVv.jpg"
+    },
+    {
       "title": "你與花火與約定",
       "tmdb_id": 1622621,
       "matched_title": "你與花火與約定",
       "poster_url": "https://image.tmdb.org/t/p/w500/wkoAxvtPrPgLPY09nJYXwhyADye.jpg"
-    },
-    {
-      "title": "劇場版 BANG DREAM! AVE MUJICA PRIMA AURORA",
-      "tmdb_id": 1614539,
-      "matched_title": "劇場版 「BanG Dream! Ave Mujica prima aurora」",
-      "poster_url": "https://image.tmdb.org/t/p/w500/9vubI8KwZIOKye9tOoHVpftPNt3.jpg"
     },
     {
       "title": "劇場版 來自深淵：覺醒的神祕",
@@ -427,12 +427,6 @@
       "tmdb_id": 88811,
       "matched_title": "南國再見，南國",
       "poster_url": "https://image.tmdb.org/t/p/w500/wDGJY29iBwGq1sVyralib1erOe0.jpg"
-    },
-    {
-      "title": "同級生",
-      "tmdb_id": 372754,
-      "matched_title": "同級生 劇場版",
-      "poster_url": "https://image.tmdb.org/t/p/w500/6zOGgbSQNtsyyZXkBRVk2zMjQYY.jpg"
     },
     {
       "title": "名偵探柯南 第30號殺人事件",
@@ -531,6 +525,12 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/A6bRi5WMSyrsZPFq9KpJZtH3Edy.jpg"
     },
     {
+      "title": "有用的人",
+      "tmdb_id": 1383091,
+      "matched_title": "有用的人",
+      "poster_url": "https://image.tmdb.org/t/p/w500/f2AHd0mWJrLLwc6elLcSNVbsy8f.jpg"
+    },
+    {
       "title": "樂園追放 心之共鳴",
       "tmdb_id": 1236857,
       "matched_title": "樂園追放：心之共鳴",
@@ -541,12 +541,6 @@
       "tmdb_id": 1538497,
       "matched_title": "歡迎光臨魔法秘境",
       "poster_url": "https://image.tmdb.org/t/p/w500/8EBeBzR24eKzgbfiPZqASoReI21.jpg"
-    },
-    {
-      "title": "深淵之上",
-      "tmdb_id": 1198746,
-      "matched_title": "深淵之上",
-      "poster_url": "https://image.tmdb.org/t/p/w500/tnU2EydvGe2mNoQfvWH2CvOZRCI.jpg"
     },
     {
       "title": "無處安放我的雙眼",
@@ -571,12 +565,6 @@
       "tmdb_id": 129,
       "matched_title": "神隱少女",
       "poster_url": "https://image.tmdb.org/t/p/w500/qIVSUzgVfg1citQeZdBDGKTinUb.jpg"
-    },
-    {
-      "title": "純愛上等！",
-      "tmdb_id": 1467982,
-      "matched_title": "純愛上等！",
-      "poster_url": "https://image.tmdb.org/t/p/w500/4WZ2Ls3cvx0IM6FuTfv7PHWrPLy.jpg"
     },
     {
       "title": "致遙不可及彼方的你",
