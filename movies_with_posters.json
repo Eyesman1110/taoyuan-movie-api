@@ -24,11 +24,6 @@
     "matched_title": "南國再見，南國",
     "poster_url": "https://image.tmdb.org/t/p/w500/wDGJY29iBwGq1sVyralib1erOe0.jpg"
   },
-  "同級生": {
-    "tmdb_id": 372754,
-    "matched_title": "同級生 劇場版",
-    "poster_url": "https://image.tmdb.org/t/p/w500/6zOGgbSQNtsyyZXkBRVk2zMjQYY.jpg"
-  },
   "名偵探柯南 第30號殺人事件": {
     "tmdb_id": 1777750,
     "matched_title": "名偵探柯南：第30號殺人事件",
@@ -153,6 +148,11 @@
     "tmdb_id": 129,
     "matched_title": "神隱少女",
     "poster_url": "https://image.tmdb.org/t/p/w500/qIVSUzgVfg1citQeZdBDGKTinUb.jpg"
+  },
+  "純愛上等！": {
+    "tmdb_id": 1467982,
+    "matched_title": "純愛上等！",
+    "poster_url": "https://image.tmdb.org/t/p/w500/4WZ2Ls3cvx0IM6FuTfv7PHWrPLy.jpg"
   },
   "致遙不可及彼方的你": {
     "tmdb_id": 1632015,
