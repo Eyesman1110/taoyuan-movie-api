@@ -185,12 +185,6 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/qIVSUzgVfg1citQeZdBDGKTinUb.jpg"
     },
     {
-      "title": "跑趴男孩",
-      "tmdb_id": 1585239,
-      "matched_title": "跑趴男孩",
-      "poster_url": "https://image.tmdb.org/t/p/w500/jZ1ZSkPDYhdgBZzQzqcFQ7lVjq9.jpg"
-    },
-    {
       "title": "高寮大劫",
       "tmdb_id": 1758055,
       "matched_title": "高寮大劫",
@@ -259,12 +253,6 @@
       "tmdb_id": null,
       "matched_title": null,
       "poster_url": null
-    },
-    {
-      "title": "南國再見，南國",
-      "tmdb_id": 88811,
-      "matched_title": "南國再見，南國",
-      "poster_url": "https://image.tmdb.org/t/p/w500/wDGJY29iBwGq1sVyralib1erOe0.jpg"
     },
     {
       "title": "名偵探柯南 第30號殺人事件",
@@ -351,6 +339,12 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/6lTDLujFmncoKG3tQUtvGoj9TnG.jpg"
     },
     {
+      "title": "皎潔深宵之月",
+      "tmdb_id": 1410955,
+      "matched_title": "皎潔深宵之月",
+      "poster_url": "https://image.tmdb.org/t/p/w500/vpZv6mKYIJj2KO9sODQOLtHrUls.jpg"
+    },
+    {
       "title": "神隱少女",
       "tmdb_id": 129,
       "matched_title": "神隱少女",
@@ -403,12 +397,6 @@
       "tmdb_id": 1263904,
       "matched_title": "鬼夜班",
       "poster_url": "https://image.tmdb.org/t/p/w500/ha0niWkYQp7G3PhLxy5eiYijGlL.jpg"
-    },
-    {
-      "title": "鬼的花嫁",
-      "tmdb_id": 1592586,
-      "matched_title": "鬼的花嫁",
-      "poster_url": "https://image.tmdb.org/t/p/w500/cXQDFzzAR9FLNvXnXF7t6oqmHAI.jpg"
     },
     {
       "title": "魔法科高中的劣等生 四葉繼承篇",
