@@ -7,10 +7,10 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/msr4CU48VrpuKwG3WvbhLf8tRZW.jpg"
     },
     {
-      "title": "歡迎光臨魔法秘境",
-      "tmdb_id": 1538497,
-      "matched_title": "歡迎光臨魔法秘境",
-      "poster_url": "https://image.tmdb.org/t/p/w500/8EBeBzR24eKzgbfiPZqASoReI21.jpg"
+      "title": "擺佈",
+      "tmdb_id": 1380163,
+      "matched_title": "擺佈",
+      "poster_url": "https://image.tmdb.org/t/p/w500/yggL7p4cgn17xd1CWbXClFAysQE.jpg"
     },
     {
       "title": "沙丘：第三部",
@@ -19,22 +19,16 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/dpxTT06JHQ9Xu95ZUlMfdP02kjD.jpg"
     },
     {
+      "title": "西元0年",
+      "tmdb_id": 1408207,
+      "matched_title": "西元0年",
+      "poster_url": "https://image.tmdb.org/t/p/w500/e4dLDlJbqP0SGLPcFdiconjY7hU.jpg"
+    },
+    {
       "title": "飢餓遊戲：黎明收割",
       "tmdb_id": 1300968,
       "matched_title": "飢餓遊戲：黎明收割",
       "poster_url": "https://image.tmdb.org/t/p/w500/bRNvk4ed1OBGXLYwIslyujjvhQy.jpg"
-    },
-    {
-      "title": "高寮大劫",
-      "tmdb_id": 1758055,
-      "matched_title": "高寮大劫",
-      "poster_url": "https://image.tmdb.org/t/p/w500/tOrRqoeBzLp4Iy7ZDgeONb39hnl.jpg"
-    },
-    {
-      "title": "鬼夜班",
-      "tmdb_id": 1263904,
-      "matched_title": "鬼夜班",
-      "poster_url": "https://image.tmdb.org/t/p/w500/ha0niWkYQp7G3PhLxy5eiYijGlL.jpg"
     }
   ],
   "星橋國際影城": [
@@ -45,16 +39,16 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/msr4CU48VrpuKwG3WvbhLf8tRZW.jpg"
     },
     {
-      "title": "情慾下的自尊：慟哭",
-      "tmdb_id": 1591402,
-      "matched_title": "情慾下的自尊：慟哭",
-      "poster_url": "https://image.tmdb.org/t/p/w500/gD3ud4YnNbY0GjOBOYLhPcqqeNy.jpg"
+      "title": "情慾下的自尊：終戀",
+      "tmdb_id": 1591609,
+      "matched_title": "情慾下的自尊：終戀",
+      "poster_url": "https://image.tmdb.org/t/p/w500/zkVSvorBqGic4g8axzliP5GDCmQ.jpg"
     },
     {
-      "title": "戴帽子的貓",
-      "tmdb_id": 1117898,
-      "matched_title": "戴帽子的貓",
-      "poster_url": "https://image.tmdb.org/t/p/w500/Y1wom3j2NMVufXNWsgpfN0kvpi.jpg"
+      "title": "擺佈",
+      "tmdb_id": 1380163,
+      "matched_title": "擺佈",
+      "poster_url": "https://image.tmdb.org/t/p/w500/yggL7p4cgn17xd1CWbXClFAysQE.jpg"
     },
     {
       "title": "時薪三百圓的死神",
@@ -105,6 +99,12 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/m4uJihTd89rmTz1V3qhu0CGXRgJ.jpg"
     },
     {
+      "title": "西元0年",
+      "tmdb_id": 1408207,
+      "matched_title": "西元0年",
+      "poster_url": "https://image.tmdb.org/t/p/w500/e4dLDlJbqP0SGLPcFdiconjY7hU.jpg"
+    },
+    {
       "title": "飢餓遊戲：黎明收割",
       "tmdb_id": 1300968,
       "matched_title": "飢餓遊戲：黎明收割",
@@ -131,12 +131,6 @@
   ],
   "威尼斯影城": [
     {
-      "title": "名偵探柯南 第30號殺人事件",
-      "tmdb_id": 1777750,
-      "matched_title": "名偵探柯南：第30號殺人事件",
-      "poster_url": "https://image.tmdb.org/t/p/w500/qf0gFuTgDlMsI5cJmpK1S15fFGF.jpg"
-    },
-    {
       "title": "復仇者聯盟5",
       "tmdb_id": 1003596,
       "matched_title": "復仇者聯盟：末日崛起",
@@ -155,22 +149,16 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/A6bRi5WMSyrsZPFq9KpJZtH3Edy.jpg"
     },
     {
-      "title": "歡迎光臨魔法秘境",
-      "tmdb_id": 1538497,
-      "matched_title": "歡迎光臨魔法秘境",
-      "poster_url": "https://image.tmdb.org/t/p/w500/8EBeBzR24eKzgbfiPZqASoReI21.jpg"
-    },
-    {
       "title": "沙丘：第三部",
       "tmdb_id": 1170608,
       "matched_title": "沙丘：第三部",
       "poster_url": "https://image.tmdb.org/t/p/w500/dpxTT06JHQ9Xu95ZUlMfdP02kjD.jpg"
     },
     {
-      "title": "神隱少女",
-      "tmdb_id": 129,
-      "matched_title": "神隱少女",
-      "poster_url": "https://image.tmdb.org/t/p/w500/qIVSUzgVfg1citQeZdBDGKTinUb.jpg"
+      "title": "跑趴男孩",
+      "tmdb_id": 1585239,
+      "matched_title": "跑趴男孩",
+      "poster_url": "https://image.tmdb.org/t/p/w500/jZ1ZSkPDYhdgBZzQzqcFQ7lVjq9.jpg"
     },
     {
       "title": "高寮大劫",
@@ -187,22 +175,28 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/msr4CU48VrpuKwG3WvbhLf8tRZW.jpg"
     },
     {
+      "title": "擺佈",
+      "tmdb_id": 1380163,
+      "matched_title": "擺佈",
+      "poster_url": "https://image.tmdb.org/t/p/w500/yggL7p4cgn17xd1CWbXClFAysQE.jpg"
+    },
+    {
       "title": "歡迎光臨魔法秘境",
       "tmdb_id": 1538497,
       "matched_title": "歡迎光臨魔法秘境",
       "poster_url": "https://image.tmdb.org/t/p/w500/8EBeBzR24eKzgbfiPZqASoReI21.jpg"
     },
     {
-      "title": "毒境突圍",
-      "tmdb_id": 1414413,
-      "matched_title": "毒境突圍",
-      "poster_url": "https://image.tmdb.org/t/p/w500/p8HdhVbRzwcHliSfuJ6LrFcDdid.jpg"
-    },
-    {
       "title": "沙丘：第三部",
       "tmdb_id": 1170608,
       "matched_title": "沙丘：第三部",
       "poster_url": "https://image.tmdb.org/t/p/w500/dpxTT06JHQ9Xu95ZUlMfdP02kjD.jpg"
+    },
+    {
+      "title": "西元0年",
+      "tmdb_id": 1408207,
+      "matched_title": "西元0年",
+      "poster_url": "https://image.tmdb.org/t/p/w500/e4dLDlJbqP0SGLPcFdiconjY7hU.jpg"
     },
     {
       "title": "飢餓遊戲：黎明收割",
@@ -215,21 +209,9 @@
       "tmdb_id": 1758055,
       "matched_title": "高寮大劫",
       "poster_url": "https://image.tmdb.org/t/p/w500/tOrRqoeBzLp4Iy7ZDgeONb39hnl.jpg"
-    },
-    {
-      "title": "鬼夜班",
-      "tmdb_id": 1263904,
-      "matched_title": "鬼夜班",
-      "poster_url": "https://image.tmdb.org/t/p/w500/ha0niWkYQp7G3PhLxy5eiYijGlL.jpg"
     }
   ],
   "桃園統領威秀影城": [
-    {
-      "title": "PTP：永遠不滅",
-      "tmdb_id": 1409517,
-      "matched_title": "SUNRISE TO SUNSET",
-      "poster_url": "https://image.tmdb.org/t/p/w500/luZ3hIBz7S5pAc2xvglzk711OBv.jpg"
-    },
     {
       "title": "你與花火與約定",
       "tmdb_id": 1622621,
@@ -243,10 +225,22 @@
       "poster_url": null
     },
     {
+      "title": "南國再見，南國",
+      "tmdb_id": 88811,
+      "matched_title": "南國再見，南國",
+      "poster_url": "https://image.tmdb.org/t/p/w500/wDGJY29iBwGq1sVyralib1erOe0.jpg"
+    },
+    {
       "title": "名偵探柯南 第30號殺人事件",
       "tmdb_id": 1777750,
       "matched_title": "名偵探柯南：第30號殺人事件",
       "poster_url": "https://image.tmdb.org/t/p/w500/qf0gFuTgDlMsI5cJmpK1S15fFGF.jpg"
+    },
+    {
+      "title": "年輕歲月",
+      "tmdb_id": 1432474,
+      "matched_title": "年輕歲月",
+      "poster_url": "https://image.tmdb.org/t/p/w500/ufBKyM0rab7PnHVYNCoJtEl5eLh.jpg"
     },
     {
       "title": "庫洛魔法使 劇場版：被封印的卡片",
@@ -261,16 +255,16 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/msr4CU48VrpuKwG3WvbhLf8tRZW.jpg"
     },
     {
-      "title": "情慾下的自尊：終戀",
-      "tmdb_id": 1591609,
-      "matched_title": "情慾下的自尊：終戀",
-      "poster_url": "https://image.tmdb.org/t/p/w500/zkVSvorBqGic4g8axzliP5GDCmQ.jpg"
-    },
-    {
       "title": "排球少年!! 垃圾場的決戰",
       "tmdb_id": 1012201,
       "matched_title": "劇場版 排球少年!! 垃圾場的決戰",
       "poster_url": "https://image.tmdb.org/t/p/w500/7eOTFvo5gyXJIHVDURKorE6ERgU.jpg"
+    },
+    {
+      "title": "擺佈",
+      "tmdb_id": 1380163,
+      "matched_title": "擺佈",
+      "poster_url": "https://image.tmdb.org/t/p/w500/yggL7p4cgn17xd1CWbXClFAysQE.jpg"
     },
     {
       "title": "時薪三百圓的死神",
@@ -297,22 +291,16 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/8EBeBzR24eKzgbfiPZqASoReI21.jpg"
     },
     {
+      "title": "正義女聲",
+      "tmdb_id": 1706689,
+      "matched_title": "正義女聲",
+      "poster_url": "https://image.tmdb.org/t/p/w500/s0BNmv4jtWp2XClygvzGqPQ0TQp.jpg"
+    },
+    {
       "title": "沙丘：第三部",
       "tmdb_id": 1170608,
       "matched_title": "沙丘：第三部",
       "poster_url": "https://image.tmdb.org/t/p/w500/dpxTT06JHQ9Xu95ZUlMfdP02kjD.jpg"
-    },
-    {
-      "title": "滄海琴聲",
-      "tmdb_id": 748681,
-      "matched_title": "滄海琴聲",
-      "poster_url": "https://image.tmdb.org/t/p/w500/dG51FRqb7aPtkfXrcPlPhRP7E3a.jpg"
-    },
-    {
-      "title": "狂風呼嘯之地",
-      "tmdb_id": 1442211,
-      "matched_title": "狂風呼嘯之地",
-      "poster_url": "https://image.tmdb.org/t/p/w500/6lTDLujFmncoKG3tQUtvGoj9TnG.jpg"
     },
     {
       "title": "神隱少女",
@@ -321,22 +309,22 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/qIVSUzgVfg1citQeZdBDGKTinUb.jpg"
     },
     {
-      "title": "與達賴喇嘛談心：尋找幸福的智慧",
-      "tmdb_id": 1340449,
-      "matched_title": "與達賴喇嘛談心：尋找幸福的智慧",
-      "poster_url": "https://image.tmdb.org/t/p/w500/7au3ITPb3geONqjtj3lAwgGC724.jpg"
-    },
-    {
       "title": "袒裎相見",
       "tmdb_id": 1765072,
       "matched_title": "袒裎相見",
       "poster_url": "https://image.tmdb.org/t/p/w500/m4uJihTd89rmTz1V3qhu0CGXRgJ.jpg"
     },
     {
-      "title": "見晴世代",
-      "tmdb_id": 1464829,
-      "matched_title": "見晴世代",
-      "poster_url": "https://image.tmdb.org/t/p/w500/n4OtiOk7uReqIjCEYfKGyqu4oA6.jpg"
+      "title": "西元0年",
+      "tmdb_id": 1408207,
+      "matched_title": "西元0年",
+      "poster_url": "https://image.tmdb.org/t/p/w500/e4dLDlJbqP0SGLPcFdiconjY7hU.jpg"
+    },
+    {
+      "title": "跑趴男孩",
+      "tmdb_id": 1585239,
+      "matched_title": "跑趴男孩",
+      "poster_url": "https://image.tmdb.org/t/p/w500/jZ1ZSkPDYhdgBZzQzqcFQ7lVjq9.jpg"
     },
     {
       "title": "重返巔峰北壁",
@@ -369,16 +357,16 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/ha0niWkYQp7G3PhLxy5eiYijGlL.jpg"
     },
     {
+      "title": "魔法科高中的劣等生 四葉繼承篇",
+      "tmdb_id": 1310387,
+      "matched_title": "魔法科高中的劣等生 四葉繼承篇",
+      "poster_url": "https://image.tmdb.org/t/p/w500/gQOebdabicgw4NsAtjGIS92ahE9.jpg"
+    },
+    {
       "title": "黑球",
       "tmdb_id": 1422041,
       "matched_title": "黑球",
       "poster_url": "https://image.tmdb.org/t/p/w500/lIGNfPlpkLyhMTLh9hxv9Y7xKsc.jpg"
-    },
-    {
-      "title": "鼠門秀",
-      "tmdb_id": 1061771,
-      "matched_title": "鼠門秀",
-      "poster_url": "https://image.tmdb.org/t/p/w500/gSqqfkVCLWTepdvGzF3uohdtcJW.jpg"
     }
   ],
   "桃園站前in89豪華影城": [
@@ -395,6 +383,12 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/Y1wom3j2NMVufXNWsgpfN0kvpi.jpg"
     },
     {
+      "title": "擺佈",
+      "tmdb_id": 1380163,
+      "matched_title": "擺佈",
+      "poster_url": "https://image.tmdb.org/t/p/w500/yggL7p4cgn17xd1CWbXClFAysQE.jpg"
+    },
+    {
       "title": "時薪三百圓的死神",
       "tmdb_id": 1688934,
       "matched_title": "時薪三百圓的死神",
@@ -407,28 +401,16 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/48Ey8H01aCY2hbfkdC0RRn5NA8R.jpg"
     },
     {
-      "title": "歡迎光臨魔法秘境",
-      "tmdb_id": 1538497,
-      "matched_title": "歡迎光臨魔法秘境",
-      "poster_url": "https://image.tmdb.org/t/p/w500/8EBeBzR24eKzgbfiPZqASoReI21.jpg"
-    },
-    {
-      "title": "毒境突圍",
-      "tmdb_id": 1414413,
-      "matched_title": "毒境突圍",
-      "poster_url": "https://image.tmdb.org/t/p/w500/p8HdhVbRzwcHliSfuJ6LrFcDdid.jpg"
-    },
-    {
       "title": "沙丘：第三部",
       "tmdb_id": 1170608,
       "matched_title": "沙丘：第三部",
       "poster_url": "https://image.tmdb.org/t/p/w500/dpxTT06JHQ9Xu95ZUlMfdP02kjD.jpg"
     },
     {
-      "title": "神隱少女",
-      "tmdb_id": 129,
-      "matched_title": "神隱少女",
-      "poster_url": "https://image.tmdb.org/t/p/w500/qIVSUzgVfg1citQeZdBDGKTinUb.jpg"
+      "title": "西元0年",
+      "tmdb_id": 1408207,
+      "matched_title": "西元0年",
+      "poster_url": "https://image.tmdb.org/t/p/w500/e4dLDlJbqP0SGLPcFdiconjY7hU.jpg"
     },
     {
       "title": "飢餓遊戲：黎明收割",
@@ -450,12 +432,6 @@
     }
   ],
   "桃園桃知道威秀影城": [
-    {
-      "title": "名偵探柯南 第30號殺人事件",
-      "tmdb_id": 1777750,
-      "matched_title": "名偵探柯南：第30號殺人事件",
-      "poster_url": "https://image.tmdb.org/t/p/w500/qf0gFuTgDlMsI5cJmpK1S15fFGF.jpg"
-    },
     {
       "title": "復仇者聯盟5",
       "tmdb_id": 1003596,
@@ -495,6 +471,12 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/msr4CU48VrpuKwG3WvbhLf8tRZW.jpg"
     },
     {
+      "title": "擺佈",
+      "tmdb_id": 1380163,
+      "matched_title": "擺佈",
+      "poster_url": "https://image.tmdb.org/t/p/w500/yggL7p4cgn17xd1CWbXClFAysQE.jpg"
+    },
+    {
       "title": "沙丘：第三部",
       "tmdb_id": 1170608,
       "matched_title": "沙丘：第三部",
@@ -507,10 +489,16 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/dG51FRqb7aPtkfXrcPlPhRP7E3a.jpg"
     },
     {
-      "title": "神隱少女",
-      "tmdb_id": 129,
-      "matched_title": "神隱少女",
-      "poster_url": "https://image.tmdb.org/t/p/w500/qIVSUzgVfg1citQeZdBDGKTinUb.jpg"
+      "title": "西元0年",
+      "tmdb_id": 1408207,
+      "matched_title": "西元0年",
+      "poster_url": "https://image.tmdb.org/t/p/w500/e4dLDlJbqP0SGLPcFdiconjY7hU.jpg"
+    },
+    {
+      "title": "跑趴男孩",
+      "tmdb_id": 1585239,
+      "matched_title": "跑趴男孩",
+      "poster_url": "https://image.tmdb.org/t/p/w500/jZ1ZSkPDYhdgBZzQzqcFQ7lVjq9.jpg"
     },
     {
       "title": "飢餓遊戲：黎明收割",
@@ -523,12 +511,6 @@
       "tmdb_id": 1758055,
       "matched_title": "高寮大劫",
       "poster_url": "https://image.tmdb.org/t/p/w500/tOrRqoeBzLp4Iy7ZDgeONb39hnl.jpg"
-    },
-    {
-      "title": "鬼夜班",
-      "tmdb_id": 1263904,
-      "matched_title": "鬼夜班",
-      "poster_url": "https://image.tmdb.org/t/p/w500/ha0niWkYQp7G3PhLxy5eiYijGlL.jpg"
     }
   ]
 }
