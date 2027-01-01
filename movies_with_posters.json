@@ -4,11 +4,6 @@
     "matched_title": "你與花火與約定",
     "poster_url": "https://image.tmdb.org/t/p/w500/wkoAxvtPrPgLPY09nJYXwhyADye.jpg"
   },
-  "南國再見，南國": {
-    "tmdb_id": 88811,
-    "matched_title": "南國再見，南國",
-    "poster_url": "https://image.tmdb.org/t/p/w500/wDGJY29iBwGq1sVyralib1erOe0.jpg"
-  },
   "名偵探柯南 第30號殺人事件": {
     "tmdb_id": 1777750,
     "matched_title": "名偵探柯南：第30號殺人事件",
@@ -114,6 +109,11 @@
     "matched_title": "西元0年",
     "poster_url": "https://image.tmdb.org/t/p/w500/e4dLDlJbqP0SGLPcFdiconjY7hU.jpg"
   },
+  "讓子彈飛": {
+    "tmdb_id": 51533,
+    "matched_title": "讓子彈飛",
+    "poster_url": "https://image.tmdb.org/t/p/w500/8usc07pZAmJcRQyZ4Ip2nPNVlO8.jpg"
+  },
   "跑趴男孩": {
     "tmdb_id": 1585239,
     "matched_title": "跑趴男孩",
@@ -144,15 +144,15 @@
     "matched_title": "鬼夜班",
     "poster_url": "https://image.tmdb.org/t/p/w500/ha0niWkYQp7G3PhLxy5eiYijGlL.jpg"
   },
+  "鬼的花嫁": {
+    "tmdb_id": 1592586,
+    "matched_title": "鬼的花嫁",
+    "poster_url": "https://image.tmdb.org/t/p/w500/cXQDFzzAR9FLNvXnXF7t6oqmHAI.jpg"
+  },
   "魔法科高中的劣等生 四葉繼承篇": {
     "tmdb_id": 1310387,
     "matched_title": "魔法科高中的劣等生 四葉繼承篇",
     "poster_url": "https://image.tmdb.org/t/p/w500/gQOebdabicgw4NsAtjGIS92ahE9.jpg"
-  },
-  "黑球": {
-    "tmdb_id": 1422041,
-    "matched_title": "黑球",
-    "poster_url": "https://image.tmdb.org/t/p/w500/lIGNfPlpkLyhMTLh9hxv9Y7xKsc.jpg"
   },
   "鼠門秀": {
     "tmdb_id": 1061771,

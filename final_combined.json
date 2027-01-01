@@ -199,6 +199,12 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/e4dLDlJbqP0SGLPcFdiconjY7hU.jpg"
     },
     {
+      "title": "讓子彈飛",
+      "tmdb_id": 51533,
+      "matched_title": "讓子彈飛",
+      "poster_url": "https://image.tmdb.org/t/p/w500/8usc07pZAmJcRQyZ4Ip2nPNVlO8.jpg"
+    },
+    {
       "title": "飢餓遊戲：黎明收割",
       "tmdb_id": 1300968,
       "matched_title": "飢餓遊戲：黎明收割",
@@ -223,12 +229,6 @@
       "tmdb_id": null,
       "matched_title": null,
       "poster_url": null
-    },
-    {
-      "title": "南國再見，南國",
-      "tmdb_id": 88811,
-      "matched_title": "南國再見，南國",
-      "poster_url": "https://image.tmdb.org/t/p/w500/wDGJY29iBwGq1sVyralib1erOe0.jpg"
     },
     {
       "title": "名偵探柯南 第30號殺人事件",
@@ -303,6 +303,12 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/dpxTT06JHQ9Xu95ZUlMfdP02kjD.jpg"
     },
     {
+      "title": "滄海琴聲",
+      "tmdb_id": 748681,
+      "matched_title": "滄海琴聲",
+      "poster_url": "https://image.tmdb.org/t/p/w500/dG51FRqb7aPtkfXrcPlPhRP7E3a.jpg"
+    },
+    {
       "title": "神隱少女",
       "tmdb_id": 129,
       "matched_title": "神隱少女",
@@ -351,22 +357,16 @@
       "poster_url": "https://image.tmdb.org/t/p/w500/tOrRqoeBzLp4Iy7ZDgeONb39hnl.jpg"
     },
     {
-      "title": "鬼夜班",
-      "tmdb_id": 1263904,
-      "matched_title": "鬼夜班",
-      "poster_url": "https://image.tmdb.org/t/p/w500/ha0niWkYQp7G3PhLxy5eiYijGlL.jpg"
+      "title": "鬼的花嫁",
+      "tmdb_id": 1592586,
+      "matched_title": "鬼的花嫁",
+      "poster_url": "https://image.tmdb.org/t/p/w500/cXQDFzzAR9FLNvXnXF7t6oqmHAI.jpg"
     },
     {
       "title": "魔法科高中的劣等生 四葉繼承篇",
       "tmdb_id": 1310387,
       "matched_title": "魔法科高中的劣等生 四葉繼承篇",
       "poster_url": "https://image.tmdb.org/t/p/w500/gQOebdabicgw4NsAtjGIS92ahE9.jpg"
-    },
-    {
-      "title": "黑球",
-      "tmdb_id": 1422041,
-      "matched_title": "黑球",
-      "poster_url": "https://image.tmdb.org/t/p/w500/lIGNfPlpkLyhMTLh9hxv9Y7xKsc.jpg"
     }
   ],
   "桃園站前in89豪華影城": [
